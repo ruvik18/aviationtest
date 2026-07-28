@@ -1,2 +1,2 @@
-/** Prepend the Next.js basePath so public-folder assets resolve correctly. */
-export const asset = (src: string) => `/nextjs${src}`;
+/** Resolve public-folder asset paths. */
+export const asset = (src: string) => src;
