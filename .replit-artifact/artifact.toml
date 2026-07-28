@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/nextjs/"
+title = "STOP Over World – Next.js"
+version = "1.0.0"
+id = "artifacts/stop-landing"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/nextjs/" ]
+localPort = 21255
+
+[services.development]
+run = "pnpm --filter @workspace/stop-landing run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/stop-landing", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/stop-landing/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21255"
+BASE_PATH = "/nextjs/"

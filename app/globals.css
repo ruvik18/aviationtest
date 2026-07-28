@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card-shadow-dark:
+    0px 13.513985633850098px 30.146581649780273px 0px rgba(0, 0, 0, 0.1),
+    0px 54.05594253540039px 54.05594253540039px 0px rgba(0, 0, 0, 0.09),
+    0px 121.62586212158203px 72.76760864257812px 0px rgba(0, 0, 0, 0.05),
+    0px 216.22377014160156px 86.28160095214844px 0px rgba(0, 0, 0, 0.01),
+    0px 338.88916015625px 94.59789276123047px 0px rgba(0, 0, 0, 0);
+}
+
+@layer base {
+  .all-unset {
+    all: unset;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+}
